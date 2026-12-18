@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "killerchat",
+  "version": "${version}",
+  "name": "KillerChat",
+  "description": "Запоминает игроков с железным мечом и по клавише отправляет в общий чат сообщение '<ник> убийца'.",
+  "authors": ["You"],
+  "icon": "killerchat.png",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.killerchat.KillerChat"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
